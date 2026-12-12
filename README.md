@@ -1,7 +1,7 @@
 # Video Editing Skills
 
 Koleksi skill agent untuk editing video, motion graphics, dan produksi video pendek.
-Satu repo ini isinya 30 skill yang siap disalin ke Antigravity, Claude Code, atau agent
+Satu repo ini isinya 32 skill yang siap disalin ke Antigravity, Claude Code, atau agent
 lain yang membaca format `SKILL.md`, plus perintah install resmi untuk skill pendamping
 yang lisensinya tidak cocok untuk disebar ulang di sini.
 
@@ -79,6 +79,19 @@ kalau framing sering ketutup caption atau UI platform.
 Catatan: salinan `bang-motion` di sini hanya berisi file teks. Gambar galeri dan
 ikon PNG dari repo aslinya tidak ikut disertakan.
 
+### Pipeline kartun 3D pendek (gaya KasurCraft)
+
+`cartoon-3d-short` dan `captions`, dari plugin Antigravity Animation Skills.
+Karakter kartun 2D di dunia 3D, dibangun dengan Three.js dan dirender dengan
+Remotion, format sekitar 55-70 detik vertikal dengan gerbang test shot sebelum
+render penuh. `captions` membuat caption word-synced sebagai klip green screen
+terpisah. Sembilan subagent pendukungnya ada di folder `agents/`.
+
+Catatan: mode Minecraft voxel di `cartoon-3d-short` butuh `engines/minecraft/`
+dari repo plugin aslinya, dan gambar referensi `gold/` tidak disertakan di sini.
+Untuk paket plugin lengkap, install dari
+[enraidev/antigravity-animation-skills](https://github.com/enraidev/antigravity-animation-skills).
+
 ## Skill pendamping (install dari sumber resminya)
 
 Skill berikut tidak disalin ke repo ini karena lisensi atau statusnya, tapi tetap
@@ -112,6 +125,8 @@ penulis aslinya dengan lisensi aslinya:
 - 28 skill dari [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills), MIT.
 - `bang-motion` dari [Bang Tutorial](https://github.com/bangtutorial/bang-motion), MIT.
 - `explainroo` dari [Vincent Schmalbach](https://github.com/vincentsch/explainroo), MIT.
+- `cartoon-3d-short`, `captions`, dan `agents/` dari
+  [enraidev/antigravity-animation-skills](https://github.com/enraidev/antigravity-animation-skills), MIT.
 
 Detail lengkapnya ada di [NOTICE.md](NOTICE.md) dan folder `licenses/`.
 README, skrip install, dan kurasi repo ini dirilis dengan lisensi MIT.

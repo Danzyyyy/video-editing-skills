@@ -34,6 +34,19 @@ Source: https://github.com/vincentsch/explainroo
 License: MIT, Copyright (c) 2026 Vincent Schmalbach.
 See `licenses/explainroo-MIT.txt`.
 
+## Antigravity Animation Skills (MIT)
+
+Source: https://github.com/enraidev/antigravity-animation-skills
+License: MIT. Copyright (c) 2026 Enrai (enraidev), Copyright (c) 2026 Fahni
+(fahniazz/claude-shorts-skills), and portions of skills/cartoon-3d-short
+Copyright (c) 2026 Mr omi. See `licenses/antigravity-animation-skills-MIT.txt`
+and `skills/cartoon-3d-short/LICENSE`.
+
+Skills: cartoon-3d-short, captions. The nine supporting subagents are in
+`agents/`. Only text files are redistributed here; the gold reference images
+are omitted, and the Minecraft voxel engine (`engines/minecraft/`) stays in
+the upstream plugin repository.
+
 ## Not redistributed here
 
 These companion skills are linked from the README instead of copied, because
